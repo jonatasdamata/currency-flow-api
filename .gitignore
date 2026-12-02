@@ -1,0 +1,4 @@
+# Arquivos locais com variaveis de ambiente e segredos.
+.env
+.env.*
+!.env.example
