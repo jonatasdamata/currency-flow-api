@@ -2,6 +2,8 @@
 
 ### API de conversão de moedas com FastAPI
 
+**Autor:** Jonatas da Mata
+
 Converta valores entre moedas usando as cotações da Alpha Vantage. O projeto oferece uma rota síncrona e duas versões assíncronas, além da documentação interativa do FastAPI.
 
 ## Recursos
